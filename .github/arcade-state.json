@@ -1,7 +1,6 @@
 {
-  "current": "breakout",
+  "current": "3d-season",
   "remaining": [
-    "3d-season",
     "domino",
     "maze-chase",
     "fireworks",
@@ -11,6 +10,6 @@
     "snake"
   ],
   "cycle": 6,
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-29",
   "catalog_version": 9
 }
