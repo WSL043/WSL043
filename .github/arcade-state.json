@@ -1,13 +1,12 @@
 {
-  "current": "maze-chase",
+  "current": "fireworks",
   "remaining": [
-    "fireworks",
     "3d-city",
     "space-shooter",
     "sorter",
     "snake"
   ],
   "cycle": 6,
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "catalog_version": 9
 }
