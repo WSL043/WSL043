@@ -11,19 +11,17 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Firework Show
+## Today's Arcade: 3D Contribution City 🏙️
 
-The calendar goes dark, then rockets relight every active day in a burst of colour.
+Today's commits have been rebuilt as a tiny skyline.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/arcade/heatmap-fireworks-dark.svg">
-    <img src="./assets/arcade/heatmap-fireworks-light.svg" alt="Firework Show" width="100%">
+    <img src="./assets/arcade/3d-city.svg" alt="3D Contribution City" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-02 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-04 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
