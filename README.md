@@ -11,17 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Space Shooter 🚀
+## Today's Arcade: Level Sorter
 
-Today's contribution grid has entered bullet-hell mode.
+Every active day flies into the bin for its level, revealing your real activity histogram.
 
 <p align="center">
   <picture>
-    <img src="./assets/arcade/space-shooter.gif" alt="Space Shooter" width="100%">
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./assets/arcade/heatmap-sorter-dark.svg">
+    <img src="./assets/arcade/heatmap-sorter-light.svg" alt="Level Sorter" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-05 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-06 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
