@@ -1,9 +1,9 @@
 {
   "owner": "WSL043",
   "source": "github-graphql",
-  "as_of": "2026-12-06",
-  "range_start": "2025-12-07",
-  "retrieved_at": "2026-12-06T08:50:16.566573+00:00",
+  "as_of": "2026-12-07",
+  "range_start": "2025-12-08",
+  "retrieved_at": "2026-12-07T09:47:30.583092+00:00",
   "columns": 53,
   "rows": 7,
   "week_starts": [
@@ -63,7 +63,7 @@
   ],
   "active_columns": {
     "0": [
-      0,
+      null,
       0,
       0,
       0,
@@ -532,7 +532,7 @@
     ],
     "52": [
       0,
-      null,
+      0,
       null,
       null,
       null,

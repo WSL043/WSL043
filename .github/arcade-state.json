@@ -1,9 +1,7 @@
 {
-  "current": "sorter",
-  "remaining": [
-    "snake"
-  ],
+  "current": "snake",
+  "remaining": [],
   "cycle": 6,
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "catalog_version": 9
 }

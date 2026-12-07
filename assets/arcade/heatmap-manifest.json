@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "source": "github-graphql",
   "scenes": [
     "fireworks",
@@ -11,26 +11,26 @@
     "minecraft"
   ],
   "analysis": {
-    "search-comparison.json": "dd38758467bb4edc1957a78213f41b936c5c5b488c6cb9b54c9a93962f71f901",
-    "search-comparison-dark.svg": "3e6dc7a4361fe595cbab5aba7a1b4654fd9109a52a33115af9be5b72329e72d7",
-    "search-comparison-light.svg": "36e9acd79b86ffb1b4c4464835bc567080876d56a802d4f355bbf4c43d41c961"
+    "search-comparison.json": "6daaff06134b1e8e979c50a84a01da5435c5bc8bf2828ef5ee5357917e8f3c22",
+    "search-comparison-dark.svg": "4e8b31cb4704a78fc8dcc86a51181e9015d44be76d2f3703f520e1fa8ce7c32b",
+    "search-comparison-light.svg": "122229939fb32f7f4c50dffb6dc29a6e6ede59856115015595e34e53ad997f26"
   },
   "engine": "svg-v3",
-  "snapshot_sha256": "6b0996b863349240d804d2de69331765a29e6a6c8b6c0f4ba17921c0430209ce",
+  "snapshot_sha256": "ac72263428fab30db2bf0d917761cc84568f5493f4a2bdb1febf7057d1e6885b",
   "assets": {
-    "heatmap-fireworks-dark.svg": "839a32b2d5a9ec24fdda2de2a4225b0c2d958068e8787b4961746018d72e0475",
-    "heatmap-fireworks-light.svg": "ce29f973ef5e4ade94c72588ea757925bc449d72b3c8c83b39d66a80497a85ab",
-    "heatmap-domino-dark.svg": "fc665935aff85e50d88d5572159dd0c7434c2dd3986646d7ea81963fe48fc62e",
-    "heatmap-domino-light.svg": "ad99284f673638172891d74ef74c821a7277f777c518ab55ec817e6f2b8354bd",
-    "heatmap-dust-dark.svg": "c450af8cba8ca74a1a68dcd96aee9f1625b6c2949db35a612073a7c96524aed3",
-    "heatmap-dust-light.svg": "8b2340a0333c04af8fb66b4048f0940b088aab8097f02ca7e3531dfec3824840",
-    "heatmap-sorter-dark.svg": "c2369ff39a52e79825249c1036908d1828220aa8b501657c3a209ad121dd94c5",
-    "heatmap-sorter-light.svg": "2a697c9a941f08c91674a8eb2c64bfddd5ce1cd651793500686c17aa736ef44e",
-    "heatmap-synth-dark.svg": "7eebcf02de49d62a2f9e793fbf020a504c40001bdd9b5d5f96f1e976a5f87326",
-    "heatmap-synth-light.svg": "822c160d641a64ed1e53aaf66311c018b88e462c8a2cca0c8a5db4191745e2fa",
-    "heatmap-claw-dark.svg": "b6049b947acfbe6271d2647f84de221f1c7e410dc1edfe044e875bf36e1e2959",
-    "heatmap-claw-light.svg": "ee5a34af98f6149a11d6073bda00a1d8f7214248d977755331ba41f72eb49b29",
-    "heatmap-minecraft-dark.svg": "01796046e754b28db27257ba5ff847874ad04c8f22c7066e1a856c89bd30cdf4",
-    "heatmap-minecraft-light.svg": "b901d2dd12fe9f02d49d54a6f3ea40a9f94938cd8a71819fd1a8e55225e3390e"
+    "heatmap-fireworks-dark.svg": "7a81cbea47325f7b8f8686e65ca0564dfff749fe62b1d88a499a75d4f4e78f90",
+    "heatmap-fireworks-light.svg": "752977bf2aa9698ed1003d9a471b6ca63a93ce21c68298cbd67b1ce3210e1c59",
+    "heatmap-domino-dark.svg": "2a6876884eaaf5e906eb13c3468b475bbed64de11a732aafffc619c9fecdc87c",
+    "heatmap-domino-light.svg": "c812e97efce0e136e2973a836d8bc78227206963b2fed98af1b59b243a40475c",
+    "heatmap-dust-dark.svg": "37fe1abfe2644112009627fed37fad1bdf7733aa2299b3322e78b7f859848441",
+    "heatmap-dust-light.svg": "b86445995b6a3ba0e2880d2b30578f0953c69f23f0177d70ee9144320797a563",
+    "heatmap-sorter-dark.svg": "cf8484d3b81d873878020981820290c3c1f1c5fcb50a779846c60fad77cce64a",
+    "heatmap-sorter-light.svg": "bc4398c98796cd2a05da17088ead23e4e1e97da46000e047b09684977e8ea323",
+    "heatmap-synth-dark.svg": "477fe0fb688169d5d8c1610050c31bbdf8bbcd7fedf7b294cb651a904185bd51",
+    "heatmap-synth-light.svg": "b734e8a8716a5846f68ea5410f5d6f1f81f29177169dda4e0851501b226ab403",
+    "heatmap-claw-dark.svg": "cae3a976fab6f79dd902567fa98bfbd6c900c69ed8051b62ff208dbd3b3198a6",
+    "heatmap-claw-light.svg": "ddb122eed7c254f741e429c496b7fcb4069ca8e2378e136a5eab01153b270e13",
+    "heatmap-minecraft-dark.svg": "2fb2182e7f403765ddfb190f3d607272b07d57af02f1eaa1f7188bb4f12e867c",
+    "heatmap-minecraft-light.svg": "d66fd7a0ba780da639c0c76b557fb637eb7d9dccf11e728865f737c3ed0ba2d1"
   }
 }
