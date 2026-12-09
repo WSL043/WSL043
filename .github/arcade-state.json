@@ -1,7 +1,6 @@
 {
-  "current": "domino",
+  "current": "space-shooter",
   "remaining": [
-    "space-shooter",
     "dust",
     "rain",
     "breakout",
@@ -26,6 +25,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "catalog_version": 9
 }
