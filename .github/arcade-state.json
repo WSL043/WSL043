@@ -1,7 +1,6 @@
 {
-  "current": "space-shooter",
+  "current": "dust",
   "remaining": [
-    "dust",
     "rain",
     "breakout",
     "galaga",
@@ -25,6 +24,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "catalog_version": 9
 }

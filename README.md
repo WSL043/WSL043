@@ -11,17 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Space Shooter 🚀
+## Today's Arcade: Pixel Dust
 
-Today's contribution grid has entered bullet-hell mode.
+Your green days crumble into drifting dust, then pull themselves back together.
 
 <p align="center">
   <picture>
-    <img src="./assets/arcade/space-shooter.gif" alt="Space Shooter" width="100%">
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./assets/arcade/heatmap-dust-dark.svg">
+    <img src="./assets/arcade/heatmap-dust-light.svg" alt="Pixel Dust" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-09 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-10 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
