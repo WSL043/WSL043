@@ -1,7 +1,6 @@
 {
-  "current": "dust",
+  "current": "rain",
   "remaining": [
-    "rain",
     "breakout",
     "galaga",
     "3d-night-green",
@@ -24,6 +23,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-11",
   "catalog_version": 9
 }
