@@ -1,7 +1,6 @@
 {
-  "current": "rain",
+  "current": "breakout",
   "remaining": [
-    "breakout",
     "galaga",
     "3d-night-green",
     "platformer",
@@ -23,6 +22,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "catalog_version": 9
 }
