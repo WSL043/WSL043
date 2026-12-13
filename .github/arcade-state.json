@@ -1,7 +1,6 @@
 {
-  "current": "breakout",
+  "current": "galaga",
   "remaining": [
-    "galaga",
     "3d-night-green",
     "platformer",
     "3d-green",
@@ -22,6 +21,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-13",
   "catalog_version": 9
 }
