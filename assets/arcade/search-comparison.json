@@ -1,8 +1,8 @@
 {
   "schema": "search-comparison-v1",
   "owner": "WSL043",
-  "date": "2026-12-13",
-  "grid_sha256": "c6e9fc03d4e97dce67574b4f843d6e5a3bf47eae221b4224aab1bac4402b7cb7",
+  "date": "2026-12-14",
+  "grid_sha256": "21b453ef34058ffd77151ba9d221bdbd6758f1a68eacdb14ee69361ea203df57",
   "rules": {
     "movement": "right/down/left/up",
     "cost": "1 + contribution level; start excluded",
@@ -297,10 +297,6 @@
           6
         ],
         [
-          0,
-          0
-        ],
-        [
           4,
           3
         ],
@@ -1621,7 +1617,7 @@
           3
         ]
       ],
-      "expanded": 346,
+      "expanded": 345,
       "steps": 51,
       "cost": 75
     },
@@ -1908,10 +1904,6 @@
           6
         ],
         [
-          0,
-          0
-        ],
-        [
           4,
           3
         ],
@@ -3260,7 +3252,7 @@
           3
         ]
       ],
-      "expanded": 353,
+      "expanded": 352,
       "steps": 53,
       "cost": 72
     },
@@ -4211,10 +4203,6 @@
           6
         ],
         [
-          0,
-          0
-        ],
-        [
           1,
           6
         ],
@@ -4815,7 +4803,7 @@
           3
         ]
       ],
-      "expanded": 332,
+      "expanded": 331,
       "steps": 53,
       "cost": 72
     }
