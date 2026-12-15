@@ -11,17 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: 3D Night Green 🌲
+## Today's Arcade: Platformer 🍄
 
-Green isometric bars on a night-time plate.
+A hero hops across your green days as platforms, collecting coins on the way to the flag.
 
 <p align="center">
   <picture>
-    <img src="./assets/arcade/3d-night-green.svg" alt="3D Night Green" width="100%">
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./assets/arcade/platformer-dark.svg">
+    <img src="./assets/arcade/platformer-light.svg" alt="Platformer" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-14 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-15 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
