@@ -1,7 +1,6 @@
 {
-  "current": "platformer",
+  "current": "3d-green",
   "remaining": [
-    "3d-green",
     "3d-night",
     "rickroll",
     "3d-season",
@@ -19,6 +18,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "catalog_version": 9
 }
