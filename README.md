@@ -11,17 +11,17 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: 3D Contribution Bars 🟩
+## Today's Arcade: 3D Night View 🌃
 
-Your year as isometric 3D bars that grow in shades of green.
+A night-time isometric plate of your year.
 
 <p align="center">
   <picture>
-    <img src="./assets/arcade/3d-green.svg" alt="3D Contribution Bars" width="100%">
+    <img src="./assets/arcade/3d-night.svg" alt="3D Night View" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-16 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-17 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->

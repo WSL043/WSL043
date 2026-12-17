@@ -1,7 +1,6 @@
 {
-  "current": "3d-green",
+  "current": "3d-night",
   "remaining": [
-    "3d-night",
     "rickroll",
     "3d-season",
     "3d-city",
@@ -18,6 +17,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "catalog_version": 9
 }
