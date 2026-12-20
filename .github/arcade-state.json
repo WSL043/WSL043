@@ -1,7 +1,6 @@
 {
-  "current": "3d-season",
+  "current": "3d-city",
   "remaining": [
-    "3d-city",
     "maze-chase",
     "bomberman",
     "3d-rainbow",
@@ -15,6 +14,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "catalog_version": 9
 }
