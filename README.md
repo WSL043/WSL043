@@ -11,19 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Maze Chase 👻
+## Today's Arcade: Bomberman 💣
 
-Dots, ghosts, and a full year of commits to chase.
+A bomber blasts through the green days of your year.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/arcade/maze-chase-dark.svg">
-    <img src="./assets/arcade/maze-chase-light.svg" alt="Maze Chase" width="100%">
+            srcset="./assets/arcade/bomberman-dark.svg">
+    <img src="./assets/arcade/bomberman-light.svg" alt="Bomberman" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-21 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-22 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
