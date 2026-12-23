@@ -1,7 +1,6 @@
 {
-  "current": "bomberman",
+  "current": "3d-rainbow",
   "remaining": [
-    "3d-rainbow",
     "minecraft",
     "claw",
     "snake",
@@ -12,6 +11,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-23",
   "catalog_version": 9
 }

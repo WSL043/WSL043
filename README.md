@@ -11,19 +11,17 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Bomberman 💣
+## Today's Arcade: 3D Rainbow Night 🌈
 
-A bomber blasts through the green days of your year.
+Night-mode 3D bars on a rainbow-lit plate.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/arcade/bomberman-dark.svg">
-    <img src="./assets/arcade/bomberman-light.svg" alt="Bomberman" width="100%">
+    <img src="./assets/arcade/3d-rainbow.svg" alt="3D Rainbow Night" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-22 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-23 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
