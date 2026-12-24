@@ -11,17 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: 3D Rainbow Night 🌈
+## Today's Arcade: Minecraft Block Miner
 
-Night-mode 3D bars on a rainbow-lit plate.
+Mine your green days into grass blocks, collect them, then rebuild the whole calendar.
 
 <p align="center">
   <picture>
-    <img src="./assets/arcade/3d-rainbow.svg" alt="3D Rainbow Night" width="100%">
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./assets/arcade/heatmap-minecraft-dark.svg">
+    <img src="./assets/arcade/heatmap-minecraft-light.svg" alt="Minecraft Block Miner" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-23 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-24 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->

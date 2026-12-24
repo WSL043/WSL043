@@ -1,7 +1,6 @@
 {
-  "current": "3d-rainbow",
+  "current": "minecraft",
   "remaining": [
-    "minecraft",
     "claw",
     "snake",
     "sorter",
@@ -11,6 +10,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "catalog_version": 9
 }
