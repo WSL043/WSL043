@@ -1,7 +1,6 @@
 {
-  "current": "minecraft",
+  "current": "claw",
   "remaining": [
-    "claw",
     "snake",
     "sorter",
     "synth",
@@ -10,6 +9,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-25",
   "catalog_version": 9
 }
