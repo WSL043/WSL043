@@ -1,7 +1,6 @@
 {
-  "current": "claw",
+  "current": "snake",
   "remaining": [
-    "snake",
     "sorter",
     "synth",
     "fireworks",
@@ -9,6 +8,6 @@
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-25",
+  "updated_on": "2026-12-26",
   "catalog_version": 9
 }

@@ -11,19 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Claw Machine
+## Today's Arcade: Snake 🐍
 
-A claw plucks your contribution days one by one, then drops them back in place.
+The classic contribution snake is having lunch.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/arcade/heatmap-claw-dark.svg">
-    <img src="./assets/arcade/heatmap-claw-light.svg" alt="Claw Machine" width="100%">
+            srcset="./assets/arcade/snake-dark.svg">
+    <img src="./assets/arcade/snake-light.svg" alt="Snake" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-25 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-26 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
