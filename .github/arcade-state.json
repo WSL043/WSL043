@@ -1,13 +1,12 @@
 {
-  "current": "snake",
+  "current": "sorter",
   "remaining": [
-    "sorter",
     "synth",
     "fireworks",
     "minesweeper",
     "bobble"
   ],
   "cycle": 7,
-  "updated_on": "2026-12-26",
+  "updated_on": "2026-12-27",
   "catalog_version": 9
 }
