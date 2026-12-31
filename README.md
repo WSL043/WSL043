@@ -11,19 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Minesweeper 🚩
+## Today's Arcade: Puzzle Bobble 🫧
 
-Your contribution grid gets swept, flag by flag.
+Bubbles in your contribution colours get popped by a bubble launcher.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/arcade/minesweeper-dark.svg">
-    <img src="./assets/arcade/minesweeper-light.svg" alt="Minesweeper" width="100%">
+            srcset="./assets/arcade/bobble-dark.svg">
+    <img src="./assets/arcade/bobble-light.svg" alt="Puzzle Bobble" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-30 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-31 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->

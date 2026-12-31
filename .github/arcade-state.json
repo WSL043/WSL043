@@ -1,9 +1,7 @@
 {
-  "current": "minesweeper",
-  "remaining": [
-    "bobble"
-  ],
+  "current": "bobble",
+  "remaining": [],
   "cycle": 7,
-  "updated_on": "2026-12-30",
+  "updated_on": "2026-12-31",
   "catalog_version": 9
 }
