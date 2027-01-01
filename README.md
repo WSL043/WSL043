@@ -11,19 +11,19 @@
 </p>
 
 <!-- ARCADE:START -->
-## Today's Arcade: Puzzle Bobble 🫧
+## Today's Arcade: Breakout 🧱
 
-Bubbles in your contribution colours get popped by a bubble launcher.
+A tiny paddle is clearing the year's contribution bricks.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/arcade/bobble-dark.svg">
-    <img src="./assets/arcade/bobble-light.svg" alt="Puzzle Bobble" width="100%">
+            srcset="./assets/arcade/breakout-dark.svg">
+    <img src="./assets/arcade/breakout-light.svg" alt="Breakout" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2026-12-31 UTC</sub></p>
+<p align="center"><sub>24 cartridges · a fresh daily draw · no back-to-back repeats · Updated 2027-01-01 UTC</sub></p>
 
 [Explore the SVG arcade](./ARCADE.md)
 <!-- ARCADE:END -->
