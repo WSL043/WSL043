@@ -1,9 +1,9 @@
 {
   "owner": "WSL043",
   "source": "github-graphql",
-  "as_of": "2027-01-01",
-  "range_start": "2026-01-02",
-  "retrieved_at": "2027-01-01T08:11:58.611135+00:00",
+  "as_of": "2027-01-02",
+  "range_start": "2026-01-03",
+  "retrieved_at": "2027-01-02T07:42:10.621351+00:00",
   "columns": 53,
   "rows": 7,
   "week_starts": [
@@ -68,7 +68,7 @@
       null,
       null,
       null,
-      0,
+      null,
       0
     ],
     "1": [
@@ -537,7 +537,7 @@
       0,
       1,
       1,
-      null
+      0
     ]
   },
   "note": "Calendar positions and levels only. Game units are not contribution counts."

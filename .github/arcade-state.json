@@ -1,7 +1,6 @@
 {
-  "current": "breakout",
+  "current": "3d-green",
   "remaining": [
-    "3d-green",
     "3d-rainbow",
     "space-shooter",
     "platformer",
@@ -26,6 +25,6 @@
     "3d-city"
   ],
   "cycle": 8,
-  "updated_on": "2027-01-01",
+  "updated_on": "2027-01-02",
   "catalog_version": 9
 }
